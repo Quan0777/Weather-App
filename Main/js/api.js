@@ -1,4 +1,4 @@
-const apiKey = '9d61f69dcb5bfbc0b3cd9aca30515436'; // API key for OpenWeather here
+const apiKey = ''; // API key for OpenWeather here
 const units = 'metric'; // the API gives °C, units.js changes it 
 const cnt = 9; // 9 forecasts
 
